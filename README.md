@@ -29,25 +29,25 @@ npm install react-konva konva --save
 ```
 
 ## 技術構成
-- @eslint/js@9.39.5
-- @tailwindcss/vite@4.3.4
+- @eslint-react/eslint-plugin@5.30.7
+- @eslint/js@10.0.1
+- @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
-- @vitejs/plugin-react@5.2.0
+- @types/react@19.3.3
+- @vitejs/plugin-react@6.3.1
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint-plugin-react@7.37.5
-- eslint@9.39.5
-- globals@17.14.0
-- konva@10.9.1
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.16.0
+- globals@17.15.0
+- konva@10.12.0
 - react-dom@19.3.1
 - react-konva@19.3.2
 - react@19.3.1
-- tailwindcss@4.3.4
-- typescript-eslint@8.72.1
+- tailwindcss@4.3.5
+- typescript-eslint@8.74.0
 - typescript@6.0.3
 - use-image@1.1.4
-- vite@8.3.5
+- vite@8.4.1
 
 ## 備忘録
 ### `src\hooks\useHandleInteractive.ts`の`handleMove`メソッドにおける描画要素Stateの更新アプローチについて
